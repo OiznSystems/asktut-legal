@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ask Tut — Healthcare Addendum (Hospital edition)</title><meta name="description" content="Ask Tut — Healthcare Addendum (Hospital edition) — Oizn Systems Inc."><link rel="canonical" href="https://asktut.com/addendum-hospital"><style>
+:root{--bg:#ffffff;--fg:#1a1a1a;--muted:#555;--line:#e3e3e3;--accent:#1F3A68;--gold:#C9962E}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121417;--fg:#e8e8e8;--muted:#aaa;--line:#2b2f36;--accent:#8fb3ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+header{border-bottom:1px solid var(--line);padding:14px 16px}header .brand{font-weight:700;color:var(--accent)}header nav a{margin-right:14px;color:var(--accent);text-decoration:none;font-size:14px}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}h1{font-size:1.9em;line-height:1.2}h2{margin-top:2em;border-bottom:1px solid var(--line);padding-bottom:.2em}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:1em 0;display:block;overflow-x:auto}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:rgba(31,58,104,.08)}
+pre{background:rgba(127,127,127,.12);padding:12px;overflow-x:auto;font-size:13px}code{font-size:.95em}
+.draft{background:#fff4d6;color:#5a3d00;border:1px solid #e6c86e;padding:8px 12px;border-radius:6px;font-size:14px;margin-bottom:16px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .draft{background:#3a2e10;color:#f3dc9a;border-color:#7a5f1c}}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:16px;color:var(--muted);font-size:13px}
+</style></head>
+<body><header><span class="brand">Ask Tut · Oizn Systems Inc.</span> &nbsp; <nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="dpa.html">DPA</a><a href="acceptable-use.html">Acceptable Use & AI</a><a href="support.html">Support</a><a href="security.html">Security</a><a href="responsible-ai.html">Responsible AI</a><a href="addendum-hospital.html">Hospital</a><a href="addendum-education.html">Education</a><a href="addendum-hr.html">HR</a></nav></header><main>
+<div class="draft"><b>Version 1.2 — reviewed by AI, pending legal sign-off.</b> Effective 2026-10-30. The English version is the official version. Questions: support@oizn.com</div>
+<h1>Ask Tut — Healthcare Addendum (HIPAA / PHIPA)</h1>
+<p><strong>DRAFT — pending legal review. Not legal advice.</strong></p>
+<p>This Healthcare Addendum ("<strong>Addendum</strong>") is part of the Ask Tut <a href="https://asktut.com/terms">Terms of Service</a> (Schedule 3) and applies <strong>only</strong> to <strong>Ask Tut for Hospital</strong>. Where it conflicts with the body of the Terms, this Addendum controls for that edition. Capitalised terms not defined here have the meaning in the Terms, the <a href="https://asktut.com/dpa">DPA</a> or the applicable health-privacy law.</p>
+<h2>1. Scope and definitions</h2>
+<p>This Addendum governs <strong>Protected Health Information ("PHI")</strong> as defined by the US Health Insurance Portability and Accountability Act ("HIPAA"), and <strong>Personal Health Information</strong> as defined by Ontario's <em>Personal Health Information Protection Act</em> ("PHIPA") and comparable provincial health-privacy laws. The Customer is the covered entity (HIPAA) or health-information custodian (PHIPA).</p>
+<h2>2. How Ask Tut for Hospital works</h2>
+<p>Ask Tut for Hospital answers questions from the Customer's own clinical record system (FHIR R4 or equivalent), <strong>as the signed-in clinician, read-only</strong>. It does not write to, order in, prescribe in, schedule in or message from the record system. It finds, summarises, compares and explains information already in the record; it does <strong>not</strong> diagnose, recommend or adjust treatment, or judge clinical urgency. <strong>Ask Tut is not a medical device.</strong> Its output is informational and must be reviewed by a qualified professional before any clinical use.</p>
+<h2>3. Oizn's role — no PHI access in the customer-hosted model</h2>
+<p>The Hospital edition is intended to run <strong>customer-hosted</strong>, in the Customer's own cloud, so that <strong>Oizn does not create, receive, maintain or transmit PHI</strong>. In that configuration Oizn is <strong>not</strong> a HIPAA Business Associate, and is <strong>not</strong> a PHIPA agent, electronic service provider ("ESP") or health-information network provider ("HINP") (PHIPA s.10(4); O. Reg. 329/04 s.6). The Customer is solely responsible for its PHIPA/HIPAA compliance and for configuring the edition accordingly. <strong>Ask Tut for Hospital is offered only as a customer-hosted deployment</strong>; a Customer must not use an Oizn-hosted subscription to process PHI, and if an Oizn-hosted tier is ever offered it will exclude PHI.</p>
+<h2>4. The AI provider and PHI (Customer's responsibility)</h2>
+<p>AI processing runs under the <strong>Customer's own agreement with its AI provider</strong>, which the Customer contracts directly. Before PHI is sent to a model, the Customer must:
+(a) hold a signed <strong>Business Associate Agreement (BAA)</strong> (or equivalent) with its AI provider — for example Anthropic's BAA covering the first-party Claude API, or Microsoft's agreement for Claude on Microsoft Foundry;
+(b) enable the provider's <strong>HIPAA-ready configuration</strong>; and
+(c) <strong>not</strong> use AI features the BAA excludes (for example the Anthropic Batch API or Files API) with PHI.
+Oizn does not resell AI and is not a party to the Customer's AI-provider agreement.</p>
+<h2>5. The support channel — PHI must not reach Oizn</h2>
+<p>Even in a customer-hosted deployment, <strong>if the Customer sends PHI to Oizn</strong> — in a support ticket, screenshot, log or Consumption-dashboard export — Oizn would receive PHI and could become a Business Associate / ESP by that receipt. The Customer must therefore send Oizn <strong>de-identified information only</strong>, and must not include PHI in any support request. If troubleshooting genuinely requires Oizn to see PHI (for example a screen-share), the parties must first execute a separate written BAA / PHIPA-ESP agreement.</p>
+<h2>6. Minimum necessary, audit, retention</h2>
+<p>The Customer configures Ask Tut's administrator rules to enforce minimum-necessary access. Every read and every (clinician-approved) action is logged in the Customer's own change history. Retention follows the custodian's own schedule and the Customer's environment.</p>
+<h2>7. Breach notification</h2>
+<p>Where Oizn holds any Customer data to which this Addendum applies, Oizn will notify the Customer of a confirmed breach <strong>without undue delay and within the shorter of the time required by law</strong> and the DPA's 48-hour commitment; the Customer meets the health-specific timelines (HIPAA: without unreasonable delay and no later than 60 days; PHIPA: at the first reasonable opportunity) to affected individuals and regulators.</p>
+<h2>8. Not legal or clinical advice</h2>
+<p>This Addendum is a draft and is not legal advice; it does not make Ask Tut a medical device or a source of medical advice. The Customer is responsible for its own regulatory compliance.</p>
+<footer>© 2026 Oizn Systems Inc. · asktut.com · This page is Ask Tut — Healthcare Addendum (Hospital edition), version 1.2 (DRAFT, pending legal sign-off).</footer></main></body></html>
